@@ -1,0 +1,39 @@
+{
+  "id": "panic-counter",
+  "name": "Panikzähler",
+  "version": "1.0.1",
+  "description": "Zählt Überschreitungen deiner Pulsgrenze und zeigt, wie oft du heute die Fassung verloren hast.",
+  "author": "7r1star",
+  "permissions": ["heartRate", "storage", "overlay"],
+  "network": [],
+  "overlay": { "width": 360, "height": 160 },
+  "settings": [
+    {
+      "key": "limit", "type": "number", "label": "Pulsgrenze (BPM)",
+      "default": 120, "min": 40, "max": 220,
+      "help": "Über dieser Grenze wird einmal gezählt. Erst unterhalb der Grenze wird der Zähler wieder bereit. Zum Testen: Try it out → Through the zones."
+    },
+    {
+      "key": "finished", "type": "toggle", "label": "Auswertung anzeigen / Zählen pausieren",
+      "default": false,
+      "help": "Zeigt den heutigen Endstand. Ausschalten setzt das Zählen fort."
+    },
+    {
+      "key": "reset", "type": "toggle", "label": "Zähler zurücksetzen",
+      "default": false,
+      "help": "Einschalten setzt den Tageszähler einmal auf 0. Für den nächsten Reset zuerst aus- und dann wieder einschalten."
+    },
+    {
+      "key": "color", "type": "color", "label": "Akzentfarbe", "default": "#5edcff"
+    },
+    {
+      "key": "text", "type": "text", "label": "Ergebnistext",
+      "default": "Heute {count}-mal die Fassung verloren.",
+      "help": "{count} wird durch die Anzahl ersetzt."
+    },
+    {
+      "key": "test", "type": "toggle", "label": "Test", "default": false,
+      "help": "Zeigt sofort eine Auswertung mit 8 Treffern. Der echte Tagesstand bleibt erhalten; das echte Zählen pausiert bis zum Ausschalten."
+    }
+  ]
+}

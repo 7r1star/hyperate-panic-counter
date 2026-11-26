@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panikzähler</title>
+  <link rel="stylesheet" href="overlay.css">
+</head>
+<body>
+  <main class="card" aria-label="Panikzähler">
+    <div class="heading">
+      <span>Panikzähler</span>
+      <span id="test" class="test" hidden>Test</span>
+      <span id="limit" class="limit">120 BPM Grenze</span>
+    </div>
+    <div class="result">
+      <span id="count" class="count">0</span>
+      <p id="text">Heute 0-mal die Fassung verloren.</p>
+    </div>
+    <div class="footer">
+      <span id="status">Warte auf Puls</span>
+      <span id="bpm"></span>
+    </div>
+  </main>
+  <script src="overlay.js"></script>
+</body>
+</html>
